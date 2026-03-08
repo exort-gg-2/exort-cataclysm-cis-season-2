@@ -5,4 +5,5 @@
 # Exort Cataclysm CIS Season 2
 
 
-➡️ **[Read full announcement](announcement.md)**
+➡️ **[Read full announcement](announcement.md)**  
+📝 **[Registration](registration.md)**  
